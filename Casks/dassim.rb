@@ -7,8 +7,8 @@
 # Users install with:  brew install --cask probaldas/tap/dassim
 # and into their own Applications folder with:  --appdir=~/Applications
 cask "dassim" do
-  version "1.0.0"
-  sha256 "14a606b104ea7eef9671cd24237ed21000ea3168d6dc32fd524cf47f9c86c03c"
+  version "1.1.0"
+  sha256 "e540649dc719d18859ddc5a5d4531dc53ae77427323239a41f816ce32702c046"
 
   url "https://github.com/probaldas/das-sim/releases/download/v#{version}/DasSim-#{version}.zip"
   name "DasSim"
